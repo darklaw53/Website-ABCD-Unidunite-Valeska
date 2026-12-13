@@ -1,0 +1,39 @@
+/*
+ * theme.css — colour palette
+ *
+ * Every palette entry becomes --color-<key>. Text styles, backgrounds,
+ * borders, and shape fills reference these vars through var().
+ */
+
+:root {
+    color-scheme: light;
+    --color-White: rgba(255,255,255,1);
+    --color-Blue: rgba(54,79,171,1);
+    --color-Pink: rgba(219,42,125,1);
+    --color-Yellow: rgba(255,202,43,1);
+    --color-Green: rgba(1,155,81,1);
+    --color-Orange: rgba(255,116,31,1);
+    --color-Black: rgba(0,0,0,1);
+    --color-Dark_Blue: rgba(23,44,121,1);
+    --color-Light_Pink: rgba(190,87,135,1);
+    --color-Dark_Green: rgba(3,99,53,1);
+}
+
+[data-theme="colors"] {
+    color-scheme: light;
+    --color-White: rgba(255,255,255,1);
+    --color-Blue: rgba(54,79,171,1);
+    --color-Pink: rgba(219,42,125,1);
+    --color-Yellow: rgba(255,202,43,1);
+    --color-Green: rgba(1,155,81,1);
+    --color-Orange: rgba(255,116,31,1);
+    --color-Black: rgba(0,0,0,1);
+    --color-Dark_Blue: rgba(23,44,121,1);
+    --color-Light_Pink: rgba(190,87,135,1);
+    --color-Dark_Green: rgba(3,99,53,1);
+}
+
+html[data-theme="colors"] [data-theme-only~="colors"] { display: revert; }
+
+html:not([data-theme]) [data-theme-only~="colors"] { display: revert; }
+

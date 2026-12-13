@@ -1,0 +1,18 @@
+/*
+ * fonts.css — @font-face declarations
+ */
+
+@font-face {
+    font-family: 'more-sugar.regular';
+    src: url('fonts/more-sugar.regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'LiberationSans';
+    src: url('fonts/LiberationSans.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+

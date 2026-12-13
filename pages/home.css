@@ -1,0 +1,890 @@
+/*
+ * pages/home.css — per-page layout for "Home"
+ *
+ * Where to edit what:
+ *   • Colours / palette ........... theme.css
+ *   • Fonts / @font-face .......... fonts.css
+ *   • Text size/colour/align ...... styles.css
+ *   • Layout / box model .......... THIS FILE
+ *
+ */
+
+.header {
+    width: 100%;
+    min-height: 100px;
+    position: sticky; top: 0;
+    z-index: 1000;
+    margin-left: auto; margin-right: auto;
+}
+
+.navbar-instance {
+    position: relative;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.link-projeto-instance {
+    position: relative;
+    flex: 1 1 160px;
+    min-width: 0;
+    min-height: 40px;
+}
+
+.link-jogo-instance {
+    position: relative;
+    flex: 1 1 160px;
+    min-width: 0;
+    min-height: 40px;
+}
+
+.link-videos-instance {
+    position: relative;
+    flex: 1 1 160px;
+    min-width: 0;
+    min-height: 40px;
+}
+
+.link-impressos-instance {
+    position: relative;
+    flex: 1 1 160px;
+    min-width: 0;
+    min-height: 40px;
+}
+
+.welcome-section {
+    width: 100%;
+    flex-grow: 1;
+    position: relative;
+    height: auto;
+    margin-left: auto; margin-right: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    padding: 20px 0px 40px 0px;
+    gap: 40px;
+}
+
+.hero-shape-group {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    align-content: flex-start;
+    padding: 0px 20px 0px 20px;
+    gap: 0;
+    --lg-neg-spacing: -75px;
+    flex: 0 1 718px;
+    min-width: 0;
+    min-height: 588px;
+}
+
+.hero-shape-group > :not([data-absolute]) ~ :not([data-absolute]) {
+    margin-top: var(--lg-neg-spacing, 0);
+}
+
+.welcome-hero-background-shape {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    padding: 0px 20px 80px 20px;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 678px;
+    clip-path: polygon(calc(100% - 101.67px) 100%, 100% 100%, 100% min(139.47px, 50%), calc(100% - 101.67px) 0, 0 0, 0 calc(100% - 92.98px), max(calc(100% - 169.44px), 50%) calc(100% - 92.98px));
+    clip-path: shape(from calc(100% - 117px) calc(100% - 21.04px), curve to calc(100% - 75.63px) 100% with calc(100% - 101.67px) 100%, line to calc(100% - 26.03px) 100%, curve to 100% calc(100% - 26.04px) with 100% 100%, line to 100% min(165.51px, 50%), curve to calc(100% - 15.34px) min(118.43px, 50%) with 100% min(139.47px, 50%), line to calc(100% - 86.33px) 21.04px, curve to calc(100% - 127.7px) 0 with calc(100% - 101.67px) 0, line to 26.03px 0, curve to 0 26.03px with 0 0, line to 0 max(calc(100% - 119.02px), 50%), curve to 26.03px calc(100% - 92.98px) with 0 calc(100% - 92.98px), line to max(calc(100% - 195.48px), 50%) calc(100% - 92.98px), curve to max(calc(100% - 154.11px), 50%) calc(100% - 71.94px) with max(calc(100% - 169.44px), 50%) calc(100% - 92.98px), close);
+    background-color: var(--color-Pink, rgba(255,140,0,1));
+    min-height: 465px;
+}
+
+.hero-text {
+    position: relative;
+    min-height: 241px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 533px;
+}
+
+.website-description-background-shape {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    padding: 30px 55px 30px 55px;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 556px;
+    clip-path: polygon(100% 100%, 100% min(79.11px, 50%), calc(100% - 55.63px) 0, 0 0, 0 100%);
+    clip-path: shape(from calc(100% - 23.54px) 100%, curve to 100% calc(100% - 23.54px) with 100% 100%, line to 100% max(calc(100% - 95.13px), 50%), curve to calc(100% - 13.54px) min(59.86px, 50%) with 100% min(79.11px, 50%), line to calc(100% - 42.09px) 19.25px, curve to calc(100% - 79.16px) 0 with calc(100% - 55.63px) 0, line to 23.54px 0, curve to 0 23.54px with 0 0, line to 0 calc(100% - 23.54px), curve to 23.54px 100% with 0 100%, close);
+    background-color: var(--color-Green, rgba(255,140,0,1));
+    min-height: 198px;
+    width: calc(100% - 121.51px);
+}
+
+.website-description-text {
+    position: relative;
+    min-height: 138px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 446px;
+}
+
+.logo-and-main-page-buttons {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    padding: 0px 20px 0px 20px;
+    gap: 20px;
+    flex: 0 1 435px;
+    min-width: 0;
+    min-height: 610px;
+}
+
+@media (max-width: 1250px) {
+    .logo-and-main-page-buttons {
+        display: none;
+    }
+}
+
+.logo-layout {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 498px;
+}
+
+.game-section-button-instance {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 305px;
+}
+
+.game-section-button.game-section-button-instance {
+    transition-property: scale;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.game-section-button.game-section-button-instance:hover {
+    scale: 1.21 1.21;
+}
+
+.video-section-button-instance {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 305px;
+}
+
+.video-section-button.video-section-button-instance {
+    transition-property: scale;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.video-section-button.video-section-button-instance:hover {
+    scale: 1.21 1.21;
+}
+
+.prints-section-button-instance {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 305px;
+}
+
+.prints-section-button.prints-section-button-instance {
+    transition-property: scale;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.prints-section-button.prints-section-button-instance:hover {
+    scale: 1.21 1.21;
+}
+
+.project-section {
+    width: 100%;
+    flex-grow: 1;
+    position: relative;
+    height: auto;
+    margin-left: auto; margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    align-content: center;
+    padding: 0px 20px 80px 20px;
+    gap: 40px;
+}
+
+@media (max-width: 768px) {
+    .project-section {
+        flex-direction: column;
+    }
+}
+
+.section-heading-instance {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 276px;
+}
+
+.project-content {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 60px;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 1138px;
+}
+
+@media (max-width: 768px) {
+    .project-content {
+        flex-direction: column;
+    }
+}
+
+.project-description-background-shape {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    padding: 30px 55px 30px 55px;
+    flex: 1 1 678px;
+    min-width: 0;
+    min-height: 479px;
+    clip-path: polygon(100% 100%, 100% 71.81px, calc(100% - 67.78px) 0, 0 0, 0 calc(100% - 71.81px), 67.78px 100%);
+    clip-path: shape(from calc(100% - 40.69px) 100%, curve to 100% calc(100% - 40.69px) with 100% 100%, line to 100% 93.35px, curve to calc(100% - 14.79px) 56.14px with 100% 71.81px, line to calc(100% - 52.99px) 15.67px, curve to calc(100% - 89.32px) 0 with calc(100% - 67.78px) 0, line to 40.69px 0, curve to 0 40.69px with 0 0, line to 0 calc(100% - 93.35px), curve to 14.79px calc(100% - 56.14px) with 0 calc(100% - 71.81px), line to 52.99px calc(100% - 15.67px), curve to 89.32px 100% with 67.78px 100%, close);
+    background-color: var(--color-Pink, rgba(255,140,0,1));
+    min-height: 479px;
+}
+
+.project-description-text {
+    position: relative;
+    min-height: 419px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 568px;
+}
+
+.project-hero-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 15px;
+    flex: 1 1 400px;
+    min-width: 0;
+    min-height: 533px;
+}
+
+@media (max-width: 1250px) {
+    .project-hero-content {
+        display: none;
+    }
+}
+
+.project-hero-image-layout {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 343px;
+}
+
+.project-hero-discription {
+    position: relative;
+    min-height: 41px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 400px;
+}
+
+.project-description-background-shape-2 {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    padding: 30px 40px 30px 40px;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 1163px;
+    clip-path: polygon(100% 100%, 100% min(34.36px, 50%), calc(100% - 34.89px) 0, 0 0, 0 max(calc(100% - 34.36px), 50%), 34.89px 100%);
+    clip-path: shape(from calc(100% - 25.89px) 100%, curve to 100% max(calc(100% - 25.89px), 50%) with 100% 100%, line to 100% min(39.52px, 50%), curve to calc(100% - 3.67px) min(30.75px, 50%) with 100% min(34.36px, 50%), line to calc(100% - 31.22px) 3.62px, curve to calc(100% - 40.04px) 0 with calc(100% - 34.89px) 0, line to 25.89px 0, curve to 0 min(25.89px, 50%) with 0 0, line to 0 max(calc(100% - 39.52px), 50%), curve to 3.67px max(calc(100% - 30.75px), 50%) with 0 max(calc(100% - 34.36px), 50%), line to 31.22px calc(100% - 3.62px), curve to 40.04px 100% with 34.89px 100%, close);
+    background-color: var(--color-Pink, rgba(255,140,0,1));
+    min-height: 115px;
+}
+
+.project-description-text-2 {
+    position: relative;
+    min-height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 1083px;
+}
+
+.tabgroupcontainer {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    align-content: center;
+    gap: 80px;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 1408px;
+}
+
+.project-cards {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 20px;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 1160px;
+}
+
+.gallery-card-for-estevao-instance {
+    position: relative;
+    flex: 1 1 373px;
+    min-width: 0;
+    min-height: 500px;
+}
+
+.gallery-card-for-never-being-to-late-instance {
+    position: relative;
+    flex: 1 1 373px;
+    min-width: 0;
+    min-height: 500px;
+}
+
+.gallery-card-for-everywhere-being-a-classroom-instance {
+    position: relative;
+    flex: 1 1 373px;
+    min-width: 0;
+    min-height: 500px;
+}
+
+.project-panels {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 20px;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 3578px;
+}
+
+.project-panel-for-estevao-instance {
+    position: relative;
+    flex: 0 1 1179px;
+    min-width: 0;
+    min-height: 716px;
+}
+
+.project-panel-for-never-being-to-late-instance {
+    position: relative;
+    flex: 0 1 1179px;
+    min-width: 0;
+    min-height: 716px;
+}
+
+.project-panel-for-everywhere-being-a-classroom-instance {
+    position: relative;
+    flex: 0 1 1179px;
+    min-width: 0;
+    min-height: 716px;
+}
+
+.game-section {
+    width: 100%;
+    flex-grow: 1;
+    position: relative;
+    height: auto;
+    margin-left: auto; margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    align-content: center;
+    padding: 0px 0px 80px 0px;
+    gap: 40px;
+}
+
+@media (max-width: 768px) {
+    .game-section {
+        flex-direction: column;
+    }
+}
+
+.section-heading-instance-2 {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 219px;
+}
+
+.game-image {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 821px;
+}
+
+.game-image {
+    transition-property: scale;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.game-image:hover {
+    scale: 1.1 1.1;
+}
+
+.game-image-layout {
+    position: relative;
+    width: 100%;
+}
+
+.videos-section {
+    width: 100%;
+    flex-grow: 1;
+    position: relative;
+    height: auto;
+    margin-left: auto; margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    align-content: center;
+    padding: 0px 0px 80px 0px;
+    gap: 40px;
+}
+
+@media (max-width: 768px) {
+    .videos-section {
+        flex-direction: column;
+    }
+}
+
+.section-heading-instance-3 {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 219px;
+}
+
+.video-list-abcdunidunite {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 40px;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 1134px;
+}
+
+.episode-1-video-card-instance {
+    position: relative;
+    flex: 1 1 545px;
+    min-width: 0;
+    min-height: 330px;
+}
+
+.episode-1-video-card.episode-1-video-card-instance {
+    transition-property: scale;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.episode-1-video-card.episode-1-video-card-instance:hover {
+    scale: 1.1 1.1;
+}
+
+.episode-2-video-card-instance {
+    position: relative;
+    flex: 1 1 545px;
+    min-width: 0;
+    min-height: 330px;
+}
+
+.episode-2-video-card.episode-2-video-card-instance {
+    transition-property: scale;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.episode-2-video-card.episode-2-video-card-instance:hover {
+    scale: 1.1 1.1;
+}
+
+.video-list-tutorials {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 40px;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 1134px;
+}
+
+.letra-lixa-video-card-instance {
+    position: relative;
+    flex: 1 1 545px;
+    min-width: 0;
+    min-height: 330px;
+}
+
+.letra-lixa-video-card.letra-lixa-video-card-instance {
+    transition-property: scale;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.letra-lixa-video-card.letra-lixa-video-card-instance:hover {
+    scale: 1.1 1.1;
+}
+
+.aviso-de-em-desenvolvimento-instance {
+    position: relative;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.alfabeto-movel-video-card-instance {
+    position: relative;
+    flex: 1 1 545px;
+    min-width: 0;
+    min-height: 330px;
+}
+
+.alfabeto-movel-video-card.alfabeto-movel-video-card-instance {
+    transition-property: scale;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.alfabeto-movel-video-card.alfabeto-movel-video-card-instance:hover {
+    scale: 1.1 1.1;
+}
+
+.aviso-de-em-desenvolvimento-instance-2 {
+    position: relative;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.impressos-section {
+    width: 100%;
+    flex-grow: 1;
+    position: relative;
+    height: auto;
+    margin-left: auto; margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    align-content: center;
+    padding: 0px 20px 80px 20px;
+    gap: 40px;
+}
+
+@media (max-width: 768px) {
+    .impressos-section {
+        flex-direction: column;
+    }
+}
+
+.section-heading-instance-4 {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 250px;
+}
+
+.video-list {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 40px;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 1130px;
+}
+
+.activity-book-print-card-instance {
+    position: relative;
+    flex: 1 1 545px;
+    min-width: 0;
+    min-height: 330px;
+}
+
+.activity-book-print-card.activity-book-print-card-instance {
+    transition-property: scale;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.activity-book-print-card.activity-book-print-card-instance:hover {
+    scale: 1.1 1.1;
+}
+
+.aviso-de-em-desenvolvimento-instance-3 {
+    position: relative;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.illustrated-alfabet-print-card-instance {
+    position: relative;
+    flex: 1 1 545px;
+    min-width: 0;
+    min-height: 330px;
+}
+
+.illustrated-alfabet-print-card.illustrated-alfabet-print-card-instance {
+    transition-property: scale;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.illustrated-alfabet-print-card.illustrated-alfabet-print-card-instance:hover {
+    scale: 1.1 1.1;
+}
+
+.aviso-de-em-desenvolvimento-instance-4 {
+    position: relative;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer {
+    width: 100%;
+    position: relative;
+    margin-top: auto;
+    height: auto;
+    margin-left: auto; margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    padding: 20px 20px 20px 20px;
+    background-color: var(--color-Blue, rgba(255,255,255,1));
+}
+
+.footer-content-background {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+    padding: 20px 0px 20px 0px;
+    gap: 40px;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 1628px;
+    clip-path: polygon(100% 0, 100% calc(100% - 52.98px), calc(100% - 65.14px) 100%, 0 100%, 0 39.74px, 65.14px 0);
+    clip-path: shape(from calc(100% - 22.52px) 0, curve to 100% 22.52px with 100% 0, line to 100% max(calc(100% - 64.9px), 50%), curve to calc(100% - 9.25px) calc(100% - 45.46px) with 100% calc(100% - 52.98px), line to calc(100% - 55.89px) calc(100% - 7.52px), curve to calc(100% - 77.06px) 100% with calc(100% - 65.14px) 100%, line to 22.52px 100%, curve to 0 calc(100% - 22.52px) with 0 100%, line to 0 51.66px, curve to 10.18px 33.53px with 0 39.74px, line to 54.96px 6.21px, curve to 77.06px 0 with 65.14px 0, close);
+    background-color: var(--color-White, rgba(255,140,0,1));
+    min-height: 265px;
+}
+
+.suporter-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    flex: 1 1 385px;
+    min-width: 0;
+    min-height: 190px;
+}
+
+.suporter-title {
+    position: relative;
+    min-height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 106px;
+}
+
+.supporter-list {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 20px;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 385px;
+}
+
+.ufpb-logo-layout {
+    position: relative;
+    flex: 1 1 100px;
+    min-width: 0;
+    min-height: 134px;
+}
+
+.proex-logo {
+    position: relative;
+    flex: 1 1 124px;
+    min-width: 0;
+    min-height: 140px;
+}
+
+.proex-logo-layout {
+    position: relative;
+    width: 100%;
+}
+
+.tvufpb-logo-layout {
+    position: relative;
+    flex: 1 1 86px;
+    min-width: 0;
+    min-height: 131px;
+}
+
+.contact-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    flex: 1 1 463px;
+    min-width: 0;
+    min-height: 163px;
+}
+
+.content-title {
+    position: relative;
+    min-height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 274px;
+}
+
+.contact-list {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 20px;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 463px;
+}
+
+.facebook-logo-layout {
+    position: relative;
+    flex: 1 1 100px;
+    min-width: 0;
+    min-height: 100px;
+}
+
+.instagram-logo-layout {
+    position: relative;
+    flex: 1 1 100px;
+    min-width: 0;
+    min-height: 100px;
+}
+
+.email-logo-layout {
+    position: relative;
+    flex: 1 1 100px;
+    min-width: 0;
+    min-height: 100px;
+}
+
+.whatsapp-logo-layout {
+    position: relative;
+    flex: 1 1 100px;
+    min-width: 0;
+    min-height: 100px;
+}
+

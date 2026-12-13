@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Home</title>
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('theme');
+                if (saved) document.documentElement.setAttribute('data-theme', saved);
+            } catch (e) {}
+        })();
+        window.__THEMES = [{slug:'colors',dark:false}];
+        window.__DESIGN_WIDTH = 1920;
+        window.__MOBILE_BP    = 768;
+    </script>
+    <link rel='stylesheet' href='theme.css'>
+    <link rel='stylesheet' href='fonts.css'>
+    <link rel='stylesheet' href='styles.css'>
+    <link rel='stylesheet' href='pages/home.css'>
+</head>
+<body>
+<main id='container'>
+        <header class='header'>
+            <nav class='navbar navbar-instance'>
+                <div class='navbar-links'>
+                    <a class='link-projeto link-projeto-instance' href='home.html#Projeto'>
+                        <div class='txt txt-link-projeto-text link-projeto-link-projeto-text'>
+                            Projeto
+                        </div>
+                    </a>
+                    <a class='link-jogo link-jogo-instance' href='home.html#Jogo'>
+                        <div class='txt txt-link-projeto-text link-projeto-link-projeto-text'>
+                            Jogo
+                        </div>
+                    </a>
+                    <a class='link-videos link-videos-instance' href='home.html#Vídeos'>
+                        <div class='txt txt-link-projeto-text link-projeto-link-projeto-text'>
+                            Vídeos
+                        </div>
+                    </a>
+                    <a class='link-impressos link-impressos-instance' href='home.html#Impressos'>
+                        <div class='txt txt-link-projeto-text link-projeto-link-projeto-text'>
+                            Impressos
+                        </div>
+                    </a>
+                </div>
+            </nav>
+        </header>
+        <section class='welcome-section'>
+            <div class='hero-shape-group'>
+                <div class='welcome-hero-background-shape'>
+                    <div class='txt txt-hero-text hero-text'>
+                        Bem-vindos ao nosso site!
+                    </div>
+                </div>
+                <div class='website-description-background-shape'>
+                    <div class='txt txt-website-description-text website-description-text'>
+                        Uma ferramenta de apoio ao processo de alfabetização destinado aos familiares, professores e tutores de crianças típicas e atípicas!
+                    </div>
+                </div>
+            </div>
+            <div class='logo-and-main-page-buttons'>
+                <img class='img img-fill logo-layout' src='images/Bem-vindos_ao_portal_da_turma__0.png' alt=''/>
+                <a class='game-section-button game-section-button-instance' href='#Jogo'>
+                    <img class='img img-fill game-section-button-games-icon-layout' src='images/ABCD_-_I_ücones_do_site-01_0.png' alt=''/>
+                    <div class='txt txt-games-text game-section-button-games-text'>
+                        Jogo
+                    </div>
+                </a>
+                <a class='video-section-button video-section-button-instance' href='#Vídeos'>
+                    <img class='img img-fill game-section-button-games-icon-layout' src='images/ABCD_-_I_ücones_do_site-03_0.png' alt=''/>
+                    <div class='txt txt-games-text game-section-button-games-text'>
+                        Vídeos
+                    </div>
+                </a>
+                <a class='prints-section-button prints-section-button-instance' href='#Impressos'>
+                    <img class='img img-fill game-section-button-games-icon-layout' src='images/ABCD_-_I_ücones_do_site-02_0.png' alt=''/>
+                    <div class='txt txt-games-text game-section-button-games-text'>
+                        Impressos
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section class='project-section'>
+            <div class='section-heading section-heading-instance' id='Projeto'>
+                <div class='txt txt-games-text-2 section-heading-games-text'>
+                    Projeto
+                </div>
+            </div>
+            <div class='project-content'>
+                <div class='project-description-background-shape'>
+                    <div class='txt txt-website-description-text project-description-text'>
+                        O “ABCD unidunitê” nasceu de um projeto de extensão universitária que propõe a integração entre comunicação, educação e inclusão social, fortalecendo o papel da Universidade Federal da Paraíba na difusão do conhecimento e na promoção do desenvolvimento humano por meio de produtos audiovisuais educativos. A iniciativa tem como objetivo principal capacitar familiares, professores e tutores para a utilização dos episódios do programa como ferramenta pedagógica voltada à alfabetização de crianças atípicas.
+                    </div>
+                </div>
+                <div class='project-hero-content'>
+                    <img class='img img-fill project-hero-image-layout' src='images/Bem-vindos_ao_portal_da_turma___27__0.png' alt=''/>
+                    <div class='txt txt-project-hero-discription project-hero-discription'>
+                        Joaninha, criança circense, é telespectadora do programa “ABCD unidunitê” (Mata Redonda/PB em 2025)
+                    </div>
+                </div>
+            </div>
+            <div class='project-description-background-shape-2'>
+                <div class='txt txt-website-description-text project-description-text-2'>
+                    O programa “ABCD unidunitê” é resultado de um trabalho colaborativo, onde cada pessoa, empresa, ONG ou instituição que participa, contribue para esse processo de criação de ferramentas educativas para uma alfabetização inclusiva e acessível.
+                </div>
+            </div>
+            <div class='tabgroupcontainer'>
+                <div class='project-cards'>
+                    <button class='gallery-card-for-estevao gallery-card-for-estevao-instance' type='button'>
+                        <div class='gallery-card-for-estevao-card-content'>
+                            <img class='img img-fill gallery-card-for-estevao-card-content-gallery-card-image-layout' src='images/Bem-vindos_ao_portal_da_turma___35__0.png' alt=''/>
+                        </div>
+                        <div class='txt txt-card-text gallery-card-for-estevao-card-text'>
+                            Conheça a história <br>de Estêvão
+                        </div>
+                    </button>
+                    <button class='gallery-card-for-never-being-to-late gallery-card-for-never-being-to-late-instance' type='button'>
+                        <div class='gallery-card-for-never-being-to-late-card-content'>
+                            <img class='img img-fill gallery-card-for-never-being-to-late-card-content-gallery-card-image-layout' src='images/Bem-vindos_ao_portal_da_turma___36__0.png' alt=''/>
+                        </div>
+                        <div class='txt txt-card-text gallery-card-for-estevao-card-text'>
+                            Nunca é tarde para aprender
+                        </div>
+                    </button>
+                    <button class='gallery-card-for-everywhere-being-a-classroom gallery-card-for-everywhere-being-a-classroom-instance' type='button'>
+                        <div class='gallery-card-for-everywhere-being-a-classroom-card-content'>
+                            <img class='img img-fill gallery-card-for-estevao-card-content-gallery-card-image-layout' src='images/Bem-vindos_ao_portal_da_turma___37__0.png' alt=''/>
+                        </div>
+                        <div class='txt txt-card-text gallery-card-for-estevao-card-text'>
+                            Todo lugar é uma sala de aula
+                        </div>
+                    </button>
+                </div>
+                <div class='project-panels'>
+                    <button class='project-panel-for-estevao project-panel-for-estevao-instance' type='button'>
+                        <div class='txt txt-card-text project-panel-for-estevao-panel-text'>
+                            Conheça a história <br>de Estêvão
+                        </div>
+                        <div class='txt txt-project-panel-content project-panel-for-estevao-project-panel-content'>
+                            Estêvão sempre esteve cercado de cuidado, dedicação e afeto. Desde muito pequeno, sua família buscou oferecer todas as oportunidades possíveis para o seu desenvolvimento. Diagnosticado com autismo ainda na infância, ele iniciou sua trajetória escolar aos cinco anos, frequentando regularmente a escola e contando com o apoio constante de professores, profissionais especializados e também da FUNAD/PB, onde recebia acompanhamento complementar. Apesar de toda essa rede de apoio, havia um desafio que persistia: a alfabetização. Os anos passavam, e ler e escrever pareciam objetivos distantes. Ainda assim, Estêvão nunca esteve sozinho. Seus pais acreditavam em seu potencial, e os educadores que cruzaram seu caminho também não desistiram de buscar alternativas que pudessem, finalmente, abrir essa porta. Foi então que surgiu uma oportunidade transformadora: o projeto de extensão “ABCD unidunitê: proposta de apoio à alfabetização através do audiovisual”. Através dessa iniciativa, Estêvão encontrou uma nova forma de aprender — mais sensível às suas necessidades, mais conectada com seu ritmo e suas formas de compreender o mundo. Utilizando princípios do método Montessori de alfabetização, o projeto proporcionou experiências mais concretas, visuais e significativas. E algo mudou. Aos 14 anos, Estêvão foi alfabetizado. Não foi apenas a conquista da leitura e da escrita — foi a descoberta de um novo universo. Com as palavras, vieram também mais autonomia, mais confiança e uma nova maneira de se relacionar com o mundo ao seu redor. Nesse processo, Estêvão também floresceu socialmente. Fez amizades, participou mais ativamente da vida escolar e passou a demonstrar, com ainda mais clareza, sua alegria e determinação. Seu esforço e sua trajetória inspiradora foram reconhecidos com o prêmio “ALUNO NOTA 10”, concedido pela Alpargatas no município de Santa Rita na Paraíba — um marco que simboliza não apenas desempenho, mas superação. Hoje, Estêvão inicia um novo capítulo no Ensino Médio. Ele segue carregando consigo aquilo que sempre o acompanhou: sua alegria genuína e uma determinação silenciosa, porém poderosa. Sua história não é apenas sobre alfabetização tardia, mas sobre persistência, inclusão e o impacto que abordagens educacionais adequadas podem ter na vida de um estudante.
+                        </div>
+                    </button>
+                    <button class='project-panel-for-never-being-to-late project-panel-for-never-being-to-late-instance' type='button'>
+                        <div class='txt txt-card-text project-panel-for-estevao-panel-text'>
+                            Nunca é tarde para aprender
+                        </div>
+                        <div class='txt txt-project-panel-content project-panel-for-estevao-project-panel-content'>
+                            Há histórias que florescem com o tempo, como sementes guardadas por décadas à espera de cuidado e oportunidade. Assim é a trajetória de Dona Maria, Dona Birina e Dona Mocinha — três mulheres que, mesmo após os 60 anos, decidiram reescrever o próprio destino por meio da alfabetização. Dona Maria e Dona Birina cresceram na zona rural, onde a infância foi breve e logo substituída pelo trabalho duro na roça e pelas responsabilidades dentro de casa. Ainda meninas, aprenderam que o dia começava cedo e terminava tarde, sempre com as mãos ocupadas e o corpo cansado. A escola ficou distante — não apenas em quilômetros, mas nas possibilidades de suas vidas. Depois vieram o casamento e os filhos, e o sonho de aprender a ler e escrever foi sendo, pouco a pouco, adiado, como algo que talvez não fosse mais possível. Dona Mocinha também nasceu no sítio, mas sua trajetória tomou outro rumo quando se mudou para trabalhar na cidade. Ainda assim, a leitura e a escrita nunca fizeram parte do seu cotidiano. Seu refúgio sempre foi o cuidado com as plantas. No pequeno jardim que cultiva com tanto carinho, ela recria um pedaço do sítio que deixou para trás — um espaço de memória, afeto e pertencimento. É ali que encontra paz, enquanto aguarda as férias para reencontrar suas origens. Hoje, porém, as três compartilham um novo capítulo. Unidas pelo projeto “ABCD unidunitê: proposta de apoio à alfabetização através do audiovisual”, elas estão descobrindo o universo das letras com coragem e dedicação. Cada palavra aprendida é uma conquista, cada sílaba formada é um passo em direção aos sonhos antigos que agora ganham nova vida. Dona Maria deseja aprender a ler para realizar um sonho simples e profundo: tocar violão e cantar as músicas da missa, acompanhando as letras com autonomia e emoção. Dona Birina carrega dentro de si o desejo de ser professora — um sonho que, mesmo tardio, revela sua vontade de aprender para também ensinar. Já Dona Mocinha quer desvendar o mundo ao seu redor, reconhecer as palavras que sempre estiveram ali, mas que agora começam a fazer sentido. Mais do que aprender a ler e escrever, essas mulheres estão se permitindo sonhar novamente. E, com a determinação que demonstram, não há dúvida de que em breve estarão não apenas lendo o mundo, mas também escrevendo suas próprias histórias com orgulho, liberdade e esperança.
+                        </div>
+                    </button>
+                    <button class='project-panel-for-everywhere-being-a-classroom project-panel-for-everywhere-being-a-classroom-instance' type='button'>
+                        <div class='txt txt-card-text project-panel-for-estevao-panel-text'>
+                            Todo lugar é uma sala de aula
+                        </div>
+                        <div class='txt txt-project-panel-content project-panel-for-estevao-project-panel-content'>
+                            Sob a lona colorida de um circo itinerante, nasceu e cresceu Ditinho, o palhaço que arranca risadas por onde passa. Por trás da pintura no rosto e do sorriso largo, está seu Rodrigo, um homem cuja vida sempre esteve entrelaçada com a arte circense. Filho de família de circo, ele começou a trabalhar desde os cinco anos de idade, aprendendo na prática os segredos do picadeiro, da convivência e da sobrevivência em constante movimento. A rotina intensa nunca lhe permitiu frequentar a escola. Enquanto outras crianças aprendiam a ler e a escrever em salas de aula, Rodrigo aprendia a montar e desmontar o circo, a improvisar números e a encantar plateias. A alfabetização parecia algo distante, quase pertencente a outro mundo. Ainda assim, sua inteligência e criatividade sempre foram suas maiores aliadas. Diante de situações que exigiam leitura, ele encontrava soluções próprias, guiado pela experiência e pela imaginação. Em determinado momento de sua trajetória, ao trabalhar em um circo onde havia uma iniciativa de ensino, surgiu uma oportunidade: uma professora foi contratada para alfabetizá-lo. Mas, apesar da tentativa, o aprendizado não aconteceu como esperado. Talvez pelo método, talvez pelo contexto, ou simplesmente pelo tempo de vida já moldado por outras urgências, e assim seu Rodrigo seguiu sem dominar a leitura e a escrita. O destino, porém, guardava uma nova chance. Já adulto, dono de seu próprio circo e conhecido como Ditinho, ele encontrou, junto com sua filha Joaninha, uma oportunidade transformadora através do projeto “ABCD unidunitê: proposta de apoio à alfabetização através do audiovisual”. Foi ali, no ambiente que sempre foi seu lar, que a aprendizagem finalmente ganhou sentido. Utilizando materiais pedagógicos inspirados na metodologia de Maria Montessori e com o acompanhamento da equipe da TV UFPB, seu Rodrigo começou a descobrir um universo até então desconhecido: o som das letras, a formação das palavras, o prazer de compreender o que antes parecia indecifrável. Cada pequeno avanço era celebrado como um grande espetáculo — talvez o mais importante de sua vida. As aulas não aconteciam em um espaço convencional. O picadeiro virava sala de aula, o espaço ao lado do trailer se transformava em ambiente de estudo, e até uma obra em construção servia como cenário para o aprendizado. Para seu Rodrigo, ficou claro que todo lugar pode ser um espaço de conhecimento, desde que haja vontade e oportunidade. A história de Ditinho é, acima de tudo, uma história de resistência, reinvenção e descoberta. Um palhaço que sempre soube fazer os outros sorrirem e que, finalmente, teve a chance de escrever sua própria história.
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <section class='game-section'>
+            <div class='section-heading-2 section-heading-instance-2' id='Jogo'>
+                <div class='txt txt-games-text-2 section-heading-games-text-2'>
+                    Jogo
+                </div>
+            </div>
+            <a class='game-image' href='https://marcelo53.itch.io/jogo-das-palavras' target='_blank' rel='noopener noreferrer'>
+                <img class='img img-fill game-image-layout' src='images/Bem-vindos_ao_portal_da_turma___32__0.png' alt=''/>
+            </a>
+        </section>
+        <section class='videos-section'>
+            <div class='section-heading-3 section-heading-instance-3' id='Vídeos'>
+                <div class='txt txt-games-text-2 section-heading-games-text-3'>
+                    Vídeos
+                </div>
+            </div>
+            <div class='video-list-abcdunidunite'>
+                <a class='episode-1-video-card episode-1-video-card-instance' href='https://www.youtube.com/watch?v=ep9msoR2Psw' target='_blank' rel='noopener noreferrer'>
+                    <img class='img img-fill episode-1-video-card-gallery-card-image-layout' src='images/Bem-vindos_ao_portal_da_turma___40__0.png' alt=''/>
+                </a>
+                <a class='episode-2-video-card episode-2-video-card-instance' href='https://www.youtube.com/watch?v=NF_G15Z59eQ' target='_blank' rel='noopener noreferrer'>
+                    <img class='img img-fill episode-1-video-card-gallery-card-image-layout' src='images/Bem-vindos_ao_portal_da_turma___39__0.png' alt=''/>
+                </a>
+            </div>
+            <div class='video-list-tutorials'>
+                <div class='letra-lixa-video-card letra-lixa-video-card-instance'>
+                    <div class='letra-lixa-video-card-gallery-card-image'>
+                        <img class='img img-fill letra-lixa-video-card-gallery-card-image-layout' src='images/Bem-vindos_ao_portal_da_turma___41__0.png' alt=''/>
+                        <div class='aviso-de-em-desenvolvimento aviso-de-em-desenvolvimento-instance'>
+                            <div class='txt txt-texto-temporario-de-aviso aviso-de-em-desenvolvimento-texto-temporario-de-aviso'>
+                                EM DESENVOLVIMENTO
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class='alfabeto-movel-video-card alfabeto-movel-video-card-instance'>
+                    <div class='alfabeto-movel-video-card-gallery-card-image'>
+                        <img class='img img-fill alfabeto-movel-video-card-gallery-card-image-layout' src='images/Bem-vindos_ao_portal_da_turma___42__0.png' alt=''/>
+                        <div class='aviso-de-em-desenvolvimento aviso-de-em-desenvolvimento-instance-2'>
+                            <div class='txt txt-texto-temporario-de-aviso aviso-de-em-desenvolvimento-texto-temporario-de-aviso'>
+                                EM DESENVOLVIMENTO
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class='impressos-section'>
+            <div class='section-heading-4 section-heading-instance-4' id='Impressos'>
+                <div class='txt txt-games-text-2 section-heading-games-text-3'>
+                    Impressos
+                </div>
+            </div>
+            <div class='video-list'>
+                <div class='activity-book-print-card activity-book-print-card-instance'>
+                    <div class='activity-book-print-card-gallery-card-image'>
+                        <img class='img img-fill activity-book-print-card-gallery-card-image-layout' src='images/Bem-vindos_ao_portal_da_turma___46__0.png' alt=''/>
+                        <div class='aviso-de-em-desenvolvimento aviso-de-em-desenvolvimento-instance-3'>
+                            <div class='txt txt-texto-temporario-de-aviso aviso-de-em-desenvolvimento-texto-temporario-de-aviso'>
+                                EM DESENVOLVIMENTO
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class='illustrated-alfabet-print-card illustrated-alfabet-print-card-instance'>
+                    <div class='illustrated-alfabet-print-card-gallery-card-image'>
+                        <img class='img img-fill illustrated-alfabet-print-card-gallery-card-image-layout' src='images/Bem-vindos_ao_portal_da_turma___48__0.png' alt=''/>
+                        <div class='aviso-de-em-desenvolvimento aviso-de-em-desenvolvimento-instance-4'>
+                            <div class='txt txt-texto-temporario-de-aviso aviso-de-em-desenvolvimento-texto-temporario-de-aviso'>
+                                EM DESENVOLVIMENTO
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class='footer'>
+            <div class='footer-content-background'>
+                <div class='suporter-content'>
+                    <div class='txt txt-suporter-title suporter-title'>
+                        Apoio
+                    </div>
+                    <div class='supporter-list'>
+                        <img class='img img-fill ufpb-logo-layout' src='images/brasao-colorido_0.png' alt=''/>
+                        <div class='proex-logo'>
+                            <img class='img img-fill proex-logo-layout' src='images/PROEX_colorido_quadrado.png' alt=''/>
+                        </div>
+                        <img class='img img-fill tvufpb-logo-layout' src='images/tv-ufpb-seeklogo.png' alt=''/>
+                    </div>
+                </div>
+                <div class='contact-content'>
+                    <div class='txt txt-suporter-title content-title'>
+                        Fale Conosco
+                    </div>
+                    <div class='contact-list'>
+                        <img class='img img-fill facebook-logo-layout' src='images/ABCD_-_I_ücones_do_site-12_0.png' alt=''/>
+                        <img class='img img-fill instagram-logo-layout' src='images/ABCD_-_I_ücones_do_site-13_0.png' alt=''/>
+                        <img class='img img-fill email-logo-layout' src='images/ABCD_-_I_ücones_do_site-14_0.png' alt=''/>
+                        <img class='img img-fill whatsapp-logo-layout' src='images/ABCD_-_I_ücones_do_site-15_0.png' alt=''/>
+                    </div>
+                </div>
+            </div>
+        </footer>
+</main>
+<script src='script.js'></script>
+</body>
+</html>
