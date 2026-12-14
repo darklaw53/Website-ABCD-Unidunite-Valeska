@@ -4,6 +4,7 @@
  * Contents:
  *   • Reset / base rules (box-sizing, body, #container, headings)
  *   • Utility classes (.hover-*, .theme-toggle, .scroll-*, .popup)
+ *   • Tab-group filmstrip + panel CSS
  *   • Pooled text styles (.txt-*) — shared across every page
  *
  * Theme colours live in theme.css.  Layout lives in pages/<slug>.css.
@@ -104,6 +105,40 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
 
 [data-theme-only] { display: none; }
 
+[data-tab-contains="cards"] {
+    overflow-x: auto !important;
+    overflow-y: hidden;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+[data-tab-contains="cards"]::-webkit-scrollbar { display: none; }
+[data-tab-contains="cards"] > [data-tab-card] {
+    scroll-snap-align: start;
+    flex-shrink: 0 !important;
+    cursor: pointer;
+}
+
+[data-tab-contains="panels"] {
+    display: grid !important;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    align-items: start;
+}
+[data-tab-contains="panels"] > [data-tab-panel] {
+    grid-column: 1;
+    grid-row: 1;
+    visibility: hidden;
+    pointer-events: none;
+}
+[data-tab-contains="panels"] > [data-tab-panel].is-active {
+    visibility: visible;
+    pointer-events: auto;
+}
+
 .navbar {
     width: 100%;
     max-width: 1820px;
@@ -158,6 +193,8 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     color: rgba(255,255,255,1);
     text-align: center;
     font-family: 'more-sugar.regular', Arial, sans-serif;
+    
+    white-space: nowrap;
 }
 
 .link-projeto-link-projeto-text {
@@ -166,7 +203,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     display: flex;
     align-items: center;
     justify-content: center;
-    flex: 0 1 99px;
+    flex: 0 1 103px;
     min-width: 0;
     min-height: 38px;
 }
@@ -267,7 +304,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
 
 .game-section-button-games-text {
     position: relative;
-    flex: 1 1 69px;
+    flex: 1 1 73px;
     min-width: 0;
 }
 
@@ -348,7 +385,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 219px;
+    max-width: 223px;
 }
 
 .txt-project-hero-discription {
@@ -410,7 +447,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 343px;
+    max-width: 347px;
 }
 
 .gallery-card-for-never-being-to-late {
@@ -496,7 +533,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 343px;
+    max-width: 347px;
 }
 
 .txt-project-panel-content {
@@ -511,7 +548,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     position: relative;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 1179px;
+    max-width: 1183px;
 }
 
 .project-panel-for-never-being-to-late {
@@ -565,7 +602,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 134px;
+    max-width: 138px;
 }
 
 .section-heading-3 {
@@ -595,7 +632,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 200px;
+    max-width: 204px;
 }
 
 .episode-1-video-card {

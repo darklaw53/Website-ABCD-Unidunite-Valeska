@@ -31,11 +31,31 @@
     min-height: 40px;
 }
 
+.link-projeto.link-projeto-instance {
+    transition-property: background-color;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.link-projeto.link-projeto-instance:hover {
+    background-color: var(--color-Dark_Blue, rgba(23,44,121,1));
+}
+
 .link-jogo-instance {
     position: relative;
     flex: 1 1 160px;
     min-width: 0;
     min-height: 40px;
+}
+
+.link-jogo.link-jogo-instance {
+    transition-property: background-color;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.link-jogo.link-jogo-instance:hover {
+    background-color: var(--color-Dark_Blue, rgba(23,44,121,1));
 }
 
 .link-videos-instance {
@@ -45,11 +65,31 @@
     min-height: 40px;
 }
 
+.link-videos.link-videos-instance {
+    transition-property: background-color;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.link-videos.link-videos-instance:hover {
+    background-color: var(--color-Dark_Blue, rgba(23,44,121,1));
+}
+
 .link-impressos-instance {
     position: relative;
     flex: 1 1 160px;
     min-width: 0;
     min-height: 40px;
+}
+
+.link-impressos.link-impressos-instance {
+    transition-property: background-color;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.link-impressos.link-impressos-instance:hover {
+    background-color: var(--color-Dark_Blue, rgba(23,44,121,1));
 }
 
 .welcome-section {
@@ -112,7 +152,7 @@
     justify-content: flex-start;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 533px;
+    max-width: 537px;
 }
 
 .website-description-background-shape {
@@ -141,7 +181,7 @@
     justify-content: flex-start;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 446px;
+    max-width: 450px;
 }
 
 .logo-and-main-page-buttons {
@@ -295,7 +335,7 @@
     justify-content: flex-start;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 568px;
+    max-width: 572px;
 }
 
 .project-hero-content {
@@ -332,7 +372,7 @@
     justify-content: center;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 400px;
+    max-width: 404px;
 }
 
 .project-description-background-shape-2 {
@@ -360,7 +400,7 @@
     justify-content: flex-start;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 1083px;
+    max-width: 1087px;
 }
 
 .tabgroupcontainer {
@@ -397,6 +437,17 @@
     min-height: 500px;
 }
 
+.gallery-card-for-estevao-card-content {
+    transition-property: background-color;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.gallery-card-for-estevao-card-content.is-selected,
+    .is-selected .gallery-card-for-estevao-card-content {
+    background-color: var(--color-Light_Pink, rgba(190,87,135,1));
+}
+
 .gallery-card-for-never-being-to-late-instance {
     position: relative;
     flex: 1 1 373px;
@@ -404,11 +455,33 @@
     min-height: 500px;
 }
 
+.gallery-card-for-never-being-to-late-card-content {
+    transition-property: background-color;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.gallery-card-for-never-being-to-late-card-content.is-selected,
+    .is-selected .gallery-card-for-never-being-to-late-card-content {
+    background-color: var(--color-Light_Pink, rgba(190,87,135,1));
+}
+
 .gallery-card-for-everywhere-being-a-classroom-instance {
     position: relative;
     flex: 1 1 373px;
     min-width: 0;
     min-height: 500px;
+}
+
+.gallery-card-for-everywhere-being-a-classroom-card-content {
+    transition-property: background-color;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.gallery-card-for-everywhere-being-a-classroom-card-content.is-selected,
+    .is-selected .gallery-card-for-everywhere-being-a-classroom-card-content {
+    background-color: var(--color-Light_Pink, rgba(190,87,135,1));
 }
 
 .project-panels {
@@ -779,7 +852,7 @@
     justify-content: center;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 106px;
+    max-width: 110px;
 }
 
 .supporter-list {
@@ -843,7 +916,7 @@
     justify-content: center;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 274px;
+    max-width: 278px;
 }
 
 .contact-list {
