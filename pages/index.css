@@ -26,7 +26,7 @@
 
 .link-projeto-instance {
     position: relative;
-    flex: 1 1 160px;
+    flex: 1 1 139px;
     min-width: 0;
     min-height: 40px;
 }
@@ -43,7 +43,7 @@
 
 .link-jogo-instance {
     position: relative;
-    flex: 1 1 160px;
+    flex: 1 1 139px;
     min-width: 0;
     min-height: 40px;
 }
@@ -60,7 +60,7 @@
 
 .link-videos-instance {
     position: relative;
-    flex: 1 1 160px;
+    flex: 1 1 139px;
     min-width: 0;
     min-height: 40px;
 }
@@ -77,7 +77,7 @@
 
 .link-impressos-instance {
     position: relative;
-    flex: 1 1 160px;
+    flex: 1 1 139px;
     min-width: 0;
     min-height: 40px;
 }
@@ -416,25 +416,56 @@
     max-width: 1408px;
 }
 
+.project-card-rack {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 1158px;
+}
+
+.tabgroup-arrow-left-instance {
+    position: relative;
+    flex: 1 1 62px;
+    min-width: 0;
+    min-height: 69px;
+}
+
+.tabgroup-arrow-left.tabgroup-arrow-left-instance {
+    transition-property: scale;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.tabgroup-arrow-left.tabgroup-arrow-left-instance:hover {
+    scale: 1.1 1.1;
+}
+
 .project-cards {
     position: relative;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
-    align-items: flex-start;
-    align-content: flex-start;
+    align-items: center;
+    align-content: center;
     gap: 20px;
-    flex: 0 0 auto;
-    width: 100%;
-    max-width: 1160px;
+    flex: 1 1 994px;
+    min-width: 0;
+    min-height: 427px;
 }
 
 .gallery-card-for-estevao-instance {
     position: relative;
-    flex: 1 1 373px;
+    flex: 1 1 318px;
     min-width: 0;
-    min-height: 500px;
+    min-height: 427px;
 }
 
 .gallery-card-for-estevao-card-content {
@@ -450,9 +481,9 @@
 
 .gallery-card-for-never-being-to-late-instance {
     position: relative;
-    flex: 1 1 373px;
+    flex: 1 1 318px;
     min-width: 0;
-    min-height: 500px;
+    min-height: 427px;
 }
 
 .gallery-card-for-never-being-to-late-card-content {
@@ -468,9 +499,9 @@
 
 .gallery-card-for-everywhere-being-a-classroom-instance {
     position: relative;
-    flex: 1 1 373px;
+    flex: 1 1 318px;
     min-width: 0;
-    min-height: 500px;
+    min-height: 427px;
 }
 
 .gallery-card-for-everywhere-being-a-classroom-card-content {
@@ -482,6 +513,23 @@
 .gallery-card-for-everywhere-being-a-classroom-card-content.is-selected,
     .is-selected .gallery-card-for-everywhere-being-a-classroom-card-content {
     background-color: var(--color-Light_Pink, rgba(190,87,135,1));
+}
+
+.tabgroup-arrow-right-instance {
+    position: relative;
+    flex: 1 1 62px;
+    min-width: 0;
+    min-height: 69px;
+}
+
+.tabgroup-arrow-right.tabgroup-arrow-right-instance {
+    transition-property: scale;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.tabgroup-arrow-right.tabgroup-arrow-right-instance:hover {
+    scale: 1.1 1.1;
 }
 
 .project-panels {
@@ -580,7 +628,7 @@
     justify-content: flex-start;
     align-items: center;
     align-content: center;
-    padding: 0px 0px 80px 0px;
+    padding: 0px 20px 80px 20px;
     gap: 40px;
 }
 
@@ -601,7 +649,7 @@
     position: relative;
     display: flex;
     flex-direction: row;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     justify-content: center;
     align-items: flex-start;
     align-content: flex-start;
@@ -649,7 +697,7 @@
     position: relative;
     display: flex;
     flex-direction: row;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     justify-content: center;
     align-items: flex-start;
     align-content: flex-start;
@@ -735,7 +783,7 @@
     max-width: 250px;
 }
 
-.video-list {
+.impressos-list {
     position: relative;
     display: flex;
     flex-direction: row;
@@ -933,7 +981,19 @@
     max-width: 463px;
 }
 
+.facebook-logo {
+    position: relative;
+    flex: 1 1 100px;
+    min-width: 0;
+    min-height: 100px;
+}
+
 .facebook-logo-layout {
+    position: relative;
+    width: 100%;
+}
+
+.instagram-logo {
     position: relative;
     flex: 1 1 100px;
     min-width: 0;
@@ -942,12 +1002,22 @@
 
 .instagram-logo-layout {
     position: relative;
+    width: 100%;
+}
+
+.email-logo {
+    position: relative;
     flex: 1 1 100px;
     min-width: 0;
     min-height: 100px;
 }
 
 .email-logo-layout {
+    position: relative;
+    width: 100%;
+}
+
+.whatsapp-logo {
     position: relative;
     flex: 1 1 100px;
     min-width: 0;
@@ -956,8 +1026,6 @@
 
 .whatsapp-logo-layout {
     position: relative;
-    flex: 1 1 100px;
-    min-width: 0;
-    min-height: 100px;
+    width: 100%;
 }
 

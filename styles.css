@@ -58,6 +58,10 @@ h1, h2, h3, h4, h5, h6 { margin: 0; padding: 0; font-weight: normal; }
 
 .img { position: relative; display: block; max-width: 100%; height: auto; object-fit: contain; }
 .img-fill { object-fit: fill; }
+.img.img-fit-fill    { object-fit: fill; }
+.img.img-fit-contain { object-fit: contain; }
+.img.img-fit-cover   { object-fit: cover; }
+.img.img-fit-square  { aspect-ratio: 1 / 1; object-fit: contain; min-height: 0; height: auto; }
 .youtube-player { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border: none; }
 img { max-width: 100%; height: auto; display: block; }
 
@@ -170,12 +174,12 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     align-content: center;
     flex: 0 1 641px;
     min-width: 0;
-    min-height: 100px;
+    min-height: 40px;
 }
 
 .link-projeto {
     width: 100%;
-    max-width: 160px;
+    max-width: 139px;
     min-height: 40px;
     display: flex;
     flex-direction: row;
@@ -183,6 +187,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     align-items: center;
     align-content: center;
+    padding: 0px 20px 0px 20px;
     background-color: var(--color-Blue, rgba(255,140,0,1));
     border-radius: 20px;
 }
@@ -210,7 +215,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
 
 .link-jogo {
     width: 100%;
-    max-width: 160px;
+    max-width: 139px;
     min-height: 40px;
     display: flex;
     flex-direction: row;
@@ -218,13 +223,14 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     align-items: center;
     align-content: center;
+    padding: 0px 20px 0px 20px;
     background-color: var(--color-Blue, rgba(255,140,0,1));
     border-radius: 20px;
 }
 
 .link-videos {
     width: 100%;
-    max-width: 160px;
+    max-width: 139px;
     min-height: 40px;
     display: flex;
     flex-direction: row;
@@ -232,13 +238,14 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     align-items: center;
     align-content: center;
+    padding: 0px 20px 0px 20px;
     background-color: var(--color-Blue, rgba(255,140,0,1));
     border-radius: 20px;
 }
 
 .link-impressos {
     width: 100%;
-    max-width: 160px;
+    max-width: 139px;
     min-height: 40px;
     display: flex;
     flex-direction: row;
@@ -246,6 +253,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     align-items: center;
     align-content: center;
+    padding: 0px 20px 0px 20px;
     background-color: var(--color-Blue, rgba(255,140,0,1));
     border-radius: 20px;
 }
@@ -396,10 +404,25 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     font-family: 'LiberationSans', Arial, sans-serif;
 }
 
+.tabgroup-arrow-left {
+    width: 100%;
+    max-width: 62px;
+    min-height: 69px;
+    clip-path: polygon(100% 0, 100% 100%, 0 50%);
+    clip-path: shape(from calc(100% - 11.15px) 6.2px, curve to 100% 12.76px with 100% 0, line to 100% calc(100% - 12.76px), curve to calc(100% - 11.15px) calc(100% - 6.2px) with 100% 100%, line to 11.15px max(calc(100% - 28.26px), 50%), curve to 11.15px min(28.26px, 50%) with 0 50%, close);
+    background-color: var(--color-Pink, rgba(255,140,0,1));
+}
+
+@media (min-width: 1024px) {
+    .tabgroup-arrow-left {
+        display: none;
+    }
+}
+
 .gallery-card-for-estevao {
     width: 100%;
-    max-width: 373px;
-    min-height: 500px;
+    max-width: 318px;
+    min-height: 427px;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -417,23 +440,23 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     align-content: center;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 373px;
-    clip-path: polygon(100% 100%, 100% 58.85px, calc(100% - 56.02px) 0, 0 0, 0 calc(100% - 58.85px), 56.02px 100%);
-    clip-path: shape(from calc(100% - 31.74px) 100%, curve to 100% calc(100% - 31.74px) with 100% 100%, line to 100% 75.65px, curve to calc(100% - 11.59px) 46.68px with 100% 58.85px, line to calc(100% - 44.43px) 12.17px, curve to calc(100% - 72.82px) 0 with calc(100% - 56.02px) 0, line to 31.74px 0, curve to 0 31.74px with 0 0, line to 0 calc(100% - 75.65px), curve to 11.59px calc(100% - 46.68px) with 0 calc(100% - 58.85px), line to 44.43px calc(100% - 12.17px), curve to 72.82px 100% with 56.02px 100%, close);
+    max-width: 318px;
+    clip-path: polygon(100% 100%, 100% 50.09px, calc(100% - 47.69px) 0, 0 0, 0 calc(100% - 50.09px), 47.69px 100%);
+    clip-path: shape(from calc(100% - 27.02px) 100%, curve to 100% calc(100% - 27.02px) with 100% 100%, line to 100% 64.4px, curve to calc(100% - 9.86px) 39.73px with 100% 50.09px, line to calc(100% - 37.82px) 10.36px, curve to calc(100% - 61.99px) 0 with calc(100% - 47.69px) 0, line to 27.02px 0, curve to 0 27.02px with 0 0, line to 0 calc(100% - 64.4px), curve to 9.86px calc(100% - 39.73px) with 0 calc(100% - 50.09px), line to 37.82px calc(100% - 10.36px), curve to 61.99px 100% with 47.69px 100%, close);
     background-color: var(--color-Pink, rgba(255,140,0,1));
-    min-height: 392px;
+    min-height: 334px;
 }
 
 .gallery-card-for-estevao-card-content-gallery-card-image-layout {
     position: relative;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 244px;
+    max-width: 208px;
 }
 
 .txt-card-text {
-    font-size: 36px;
-    line-height: 45px;
+    font-size: 30px;
+    line-height: 38px;
     color: rgba(219,42,125,1);
     text-align: center;
     font-family: 'more-sugar.regular', Arial, sans-serif;
@@ -441,19 +464,19 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
 
 .gallery-card-for-estevao-card-text {
     position: relative;
-    min-height: 88px;
+    min-height: 73px;
     display: flex;
     align-items: center;
     justify-content: center;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 347px;
+    max-width: 290px;
 }
 
 .gallery-card-for-never-being-to-late {
     width: 100%;
-    max-width: 373px;
-    min-height: 500px;
+    max-width: 318px;
+    min-height: 427px;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -471,24 +494,24 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     align-content: center;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 373px;
-    clip-path: polygon(100% 100%, 100% 58.85px, calc(100% - 56.02px) 0, 0 0, 0 calc(100% - 58.85px), 56.02px 100%);
-    clip-path: shape(from calc(100% - 31.74px) 100%, curve to 100% calc(100% - 31.74px) with 100% 100%, line to 100% 75.65px, curve to calc(100% - 11.59px) 46.68px with 100% 58.85px, line to calc(100% - 44.43px) 12.17px, curve to calc(100% - 72.82px) 0 with calc(100% - 56.02px) 0, line to 31.74px 0, curve to 0 31.74px with 0 0, line to 0 calc(100% - 75.65px), curve to 11.59px calc(100% - 46.68px) with 0 calc(100% - 58.85px), line to 44.43px calc(100% - 12.17px), curve to 72.82px 100% with 56.02px 100%, close);
+    max-width: 318px;
+    clip-path: polygon(100% 100%, 100% 50.09px, calc(100% - 47.69px) 0, 0 0, 0 calc(100% - 50.09px), 47.69px 100%);
+    clip-path: shape(from calc(100% - 27.02px) 100%, curve to 100% calc(100% - 27.02px) with 100% 100%, line to 100% 64.4px, curve to calc(100% - 9.86px) 39.73px with 100% 50.09px, line to calc(100% - 37.82px) 10.36px, curve to calc(100% - 61.99px) 0 with calc(100% - 47.69px) 0, line to 27.02px 0, curve to 0 27.02px with 0 0, line to 0 calc(100% - 64.4px), curve to 9.86px calc(100% - 39.73px) with 0 calc(100% - 50.09px), line to 37.82px calc(100% - 10.36px), curve to 61.99px 100% with 47.69px 100%, close);
     background-color: var(--color-Pink, rgba(255,140,0,1));
-    min-height: 392px;
+    min-height: 334px;
 }
 
 .gallery-card-for-never-being-to-late-card-content-gallery-card-image-layout {
     position: relative;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 306px;
+    max-width: 262px;
 }
 
 .gallery-card-for-everywhere-being-a-classroom {
     width: 100%;
-    max-width: 373px;
-    min-height: 500px;
+    max-width: 318px;
+    min-height: 427px;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -506,11 +529,26 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     align-content: center;
     flex: 0 0 auto;
     width: 100%;
-    max-width: 373px;
-    clip-path: polygon(100% 100%, 100% 58.85px, calc(100% - 56.02px) 0, 0 0, 0 calc(100% - 58.85px), 56.02px 100%);
-    clip-path: shape(from calc(100% - 31.74px) 100%, curve to 100% calc(100% - 31.74px) with 100% 100%, line to 100% 75.65px, curve to calc(100% - 11.59px) 46.68px with 100% 58.85px, line to calc(100% - 44.43px) 12.17px, curve to calc(100% - 72.82px) 0 with calc(100% - 56.02px) 0, line to 31.74px 0, curve to 0 31.74px with 0 0, line to 0 calc(100% - 75.65px), curve to 11.59px calc(100% - 46.68px) with 0 calc(100% - 58.85px), line to 44.43px calc(100% - 12.17px), curve to 72.82px 100% with 56.02px 100%, close);
+    max-width: 318px;
+    clip-path: polygon(100% 100%, 100% 50.09px, calc(100% - 47.69px) 0, 0 0, 0 calc(100% - 50.09px), 47.69px 100%);
+    clip-path: shape(from calc(100% - 27.02px) 100%, curve to 100% calc(100% - 27.02px) with 100% 100%, line to 100% 64.4px, curve to calc(100% - 9.86px) 39.73px with 100% 50.09px, line to calc(100% - 37.82px) 10.36px, curve to calc(100% - 61.99px) 0 with calc(100% - 47.69px) 0, line to 27.02px 0, curve to 0 27.02px with 0 0, line to 0 calc(100% - 64.4px), curve to 9.86px calc(100% - 39.73px) with 0 calc(100% - 50.09px), line to 37.82px calc(100% - 10.36px), curve to 61.99px 100% with 47.69px 100%, close);
     background-color: var(--color-Pink, rgba(255,140,0,1));
-    min-height: 392px;
+    min-height: 334px;
+}
+
+.tabgroup-arrow-right {
+    width: 100%;
+    max-width: 62px;
+    min-height: 69px;
+    clip-path: polygon(0 100%, 0 0, 100% 50%);
+    clip-path: shape(from 11.15px calc(100% - 6.2px), curve to 0 calc(100% - 12.76px) with 0 100%, line to 0 12.76px, curve to 11.15px 6.2px with 0 0, line to calc(100% - 11.15px) min(28.26px, 50%), curve to calc(100% - 11.15px) max(calc(100% - 28.26px), 50%) with 100% 50%, close);
+    background-color: var(--color-Pink, rgba(255,140,0,1));
+}
+
+@media (min-width: 1024px) {
+    .tabgroup-arrow-right {
+        display: none;
+    }
 }
 
 .project-panel-for-estevao {
@@ -525,6 +563,14 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     gap: 20px;
 }
 
+.txt-panel-text {
+    font-size: 36px;
+    line-height: 45px;
+    color: rgba(219,42,125,1);
+    text-align: center;
+    font-family: 'more-sugar.regular', Arial, sans-serif;
+}
+
 .project-panel-for-estevao-panel-text {
     position: relative;
     min-height: 88px;
@@ -534,6 +580,12 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     flex: 0 0 auto;
     width: 100%;
     max-width: 347px;
+}
+
+@media (max-width: 768px) {
+    .project-panel-for-estevao-panel-text {
+        display: none;
+    }
 }
 
 .txt-project-panel-content {
@@ -563,6 +615,12 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     gap: 20px;
 }
 
+@media (max-width: 768px) {
+    .project-panel-for-estevao-panel-text {
+        display: none;
+    }
+}
+
 .project-panel-for-everywhere-being-a-classroom {
     width: 100%;
     max-width: 1179px;
@@ -573,6 +631,12 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     align-items: center;
     align-content: center;
     gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .project-panel-for-estevao-panel-text {
+        display: none;
+    }
 }
 
 .section-heading-2 {
@@ -644,6 +708,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     align-items: center;
     align-content: center;
+    padding: 20px 20px 20px 20px;
     clip-path: polygon(100% 100%, 100% 49.5px, calc(100% - 54.5px) 0, 0 0, 0 calc(100% - 49.5px), 54.5px 100%);
     clip-path: shape(from calc(100% - 28.05px) 100%, curve to 100% calc(100% - 28.05px) with 100% 100%, line to 100% 64.35px, curve to calc(100% - 10.99px) 39.52px with 100% 49.5px, line to calc(100% - 43.51px) 9.98px, curve to calc(100% - 69.35px) 0 with calc(100% - 54.5px) 0, line to 28.05px 0, curve to 0 28.05px with 0 0, line to 0 calc(100% - 64.35px), curve to 10.99px calc(100% - 39.52px) with 0 calc(100% - 49.5px), line to 43.51px calc(100% - 9.98px), curve to 69.35px 100% with 54.5px 100%, close);
     background-color: var(--color-Blue, rgba(255,140,0,1));
@@ -666,6 +731,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     align-items: center;
     align-content: center;
+    padding: 20px 20px 20px 20px;
     clip-path: polygon(100% 100%, 100% 49.5px, calc(100% - 54.5px) 0, 0 0, 0 calc(100% - 49.5px), 54.5px 100%);
     clip-path: shape(from calc(100% - 28.05px) 100%, curve to 100% calc(100% - 28.05px) with 100% 100%, line to 100% 64.35px, curve to calc(100% - 10.99px) 39.52px with 100% 49.5px, line to calc(100% - 43.51px) 9.98px, curve to calc(100% - 69.35px) 0 with calc(100% - 54.5px) 0, line to 28.05px 0, curve to 0 28.05px with 0 0, line to 0 calc(100% - 64.35px), curve to 10.99px calc(100% - 39.52px) with 0 calc(100% - 49.5px), line to 43.51px calc(100% - 9.98px), curve to 69.35px 100% with 54.5px 100%, close);
     background-color: var(--color-Blue, rgba(255,140,0,1));
@@ -681,6 +747,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     align-items: center;
     align-content: center;
+    padding: 20px 20px 20px 20px;
     clip-path: polygon(100% 100%, 100% 49.5px, calc(100% - 54.5px) 0, 0 0, 0 calc(100% - 49.5px), 54.5px 100%);
     clip-path: shape(from calc(100% - 28.05px) 100%, curve to 100% calc(100% - 28.05px) with 100% 100%, line to 100% 64.35px, curve to calc(100% - 10.99px) 39.52px with 100% 49.5px, line to calc(100% - 43.51px) 9.98px, curve to calc(100% - 69.35px) 0 with calc(100% - 54.5px) 0, line to 28.05px 0, curve to 0 28.05px with 0 0, line to 0 calc(100% - 64.35px), curve to 10.99px calc(100% - 39.52px) with 0 calc(100% - 49.5px), line to 43.51px calc(100% - 9.98px), curve to 69.35px 100% with 54.5px 100%, close);
     background-color: var(--color-Blue, rgba(255,140,0,1));
@@ -738,6 +805,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     align-items: center;
     align-content: center;
+    padding: 20px 20px 20px 20px;
     clip-path: polygon(100% 100%, 100% 49.5px, calc(100% - 54.5px) 0, 0 0, 0 calc(100% - 49.5px), 54.5px 100%);
     clip-path: shape(from calc(100% - 28.05px) 100%, curve to 100% calc(100% - 28.05px) with 100% 100%, line to 100% 64.35px, curve to calc(100% - 10.99px) 39.52px with 100% 49.5px, line to calc(100% - 43.51px) 9.98px, curve to calc(100% - 69.35px) 0 with calc(100% - 54.5px) 0, line to 28.05px 0, curve to 0 28.05px with 0 0, line to 0 calc(100% - 64.35px), curve to 10.99px calc(100% - 39.52px) with 0 calc(100% - 49.5px), line to 43.51px calc(100% - 9.98px), curve to 69.35px 100% with 54.5px 100%, close);
     background-color: var(--color-Blue, rgba(255,140,0,1));
@@ -786,6 +854,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     align-items: center;
     align-content: center;
+    padding: 20px 20px 20px 20px;
     clip-path: polygon(100% 100%, 100% 49.5px, calc(100% - 54.5px) 0, 0 0, 0 calc(100% - 49.5px), 54.5px 100%);
     clip-path: shape(from calc(100% - 28.05px) 100%, curve to 100% calc(100% - 28.05px) with 100% 100%, line to 100% 64.35px, curve to calc(100% - 10.99px) 39.52px with 100% 49.5px, line to calc(100% - 43.51px) 9.98px, curve to calc(100% - 69.35px) 0 with calc(100% - 54.5px) 0, line to 28.05px 0, curve to 0 28.05px with 0 0, line to 0 calc(100% - 64.35px), curve to 10.99px calc(100% - 39.52px) with 0 calc(100% - 49.5px), line to 43.51px calc(100% - 9.98px), curve to 69.35px 100% with 54.5px 100%, close);
     background-color: var(--color-Green, rgba(255,140,0,1));
@@ -815,6 +884,7 @@ a:focus-visible, button:focus-visible, [role='button']:focus-visible {
     justify-content: center;
     align-items: center;
     align-content: center;
+    padding: 20px 20px 20px 20px;
     clip-path: polygon(100% 100%, 100% 49.5px, calc(100% - 54.5px) 0, 0 0, 0 calc(100% - 49.5px), 54.5px 100%);
     clip-path: shape(from calc(100% - 28.05px) 100%, curve to 100% calc(100% - 28.05px) with 100% 100%, line to 100% 64.35px, curve to calc(100% - 10.99px) 39.52px with 100% 49.5px, line to calc(100% - 43.51px) 9.98px, curve to calc(100% - 69.35px) 0 with calc(100% - 54.5px) 0, line to 28.05px 0, curve to 0 28.05px with 0 0, line to 0 calc(100% - 64.35px), curve to 10.99px calc(100% - 39.52px) with 0 calc(100% - 49.5px), line to 43.51px calc(100% - 9.98px), curve to 69.35px 100% with 54.5px 100%, close);
     background-color: var(--color-Green, rgba(255,140,0,1));
